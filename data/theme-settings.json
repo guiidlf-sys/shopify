@@ -1,0 +1,12 @@
+{
+  "_comment": "Overrides appliques au theme actif (compatibles avec les themes Online Store 2.0 comme Dawn). Adaptez les cles si votre theme utilise un schema de settings different.",
+  "colors_solid_button_labels": "#FFFFFF",
+  "colors_accent_1": "#1A1A1A",
+  "colors_accent_2": "#F5C518",
+  "colors_text": "#1A1A1A",
+  "colors_background_1": "#FFFFFF",
+  "colors_background_2": "#F7F7F5",
+  "type_header_font": "assistant_n4",
+  "type_body_font": "assistant_n4",
+  "logo_width": 120
+}

@@ -1,0 +1,14 @@
+{
+  "name": "shopify-store-setup",
+  "version": "1.0.0",
+  "description": "Automatisation de la creation d'une boutique Shopify (theme, pages, navigation, collections, produits) via l'Admin API",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "setup": "node scripts/setup-store.mjs",
+    "setup:live": "node scripts/setup-store.mjs --live"
+  }
+}

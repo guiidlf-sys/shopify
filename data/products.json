@@ -1,0 +1,182 @@
+[
+  {
+    "collection": "Animaux",
+    "title": "Fontaine à eau filtrante pour chat",
+    "description": "Fontaine silencieuse avec filtre triple action, encourage les chats à mieux s'hydrater. Réservoir 2L, LED de niveau d'eau.",
+    "price": "29.90",
+    "compareAtPrice": "49.90",
+    "tags": ["animaux", "chat", "bien-être animal"],
+    "whyTrending": "Le bien-être animal reste l'une des niches les plus stables en dropshipping ; produit consommable (filtres à remplacer) qui génère du revenu récurrent."
+  },
+  {
+    "collection": "Animaux",
+    "title": "Tapis de fouille anti-glouton pour chien",
+    "description": "Tapis en tissu avec poches et plis pour ralentir la prise alimentaire et stimuler l'odorat du chien. Lavable en machine.",
+    "price": "19.90",
+    "compareAtPrice": "34.90",
+    "tags": ["animaux", "chien", "enrichissement"],
+    "whyTrending": "Produit à effet 'wow' visuel, faible coût d'expédition, forte marge et forte demande sur les réseaux sociaux."
+  },
+  {
+    "collection": "Animaux",
+    "title": "Traceur GPS pour collier d'animal",
+    "description": "Traceur GPS léger et étanche, suivi en temps réel via application mobile, autonomie 7 jours.",
+    "price": "39.90",
+    "compareAtPrice": "69.90",
+    "tags": ["animaux", "sécurité", "gps", "tech"],
+    "whyTrending": "Produit tech à forte valeur perçue qui répond à un vrai besoin (peur de perdre son animal) : bon taux de conversion."
+  },
+  {
+    "collection": "Animaux",
+    "title": "Gant de toilettage anti-poils",
+    "description": "Gant en silicone souple qui masse l'animal tout en retirant les poils morts. Utilisable sec ou humide.",
+    "price": "12.90",
+    "compareAtPrice": "22.90",
+    "tags": ["animaux", "toilettage"],
+    "whyTrending": "Ticket d'entrée bas, utilité évidente, très forte marge brute et bon produit d'appel dans une collection Animaux."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Purificateur d'air portable USB",
+    "description": "Mini purificateur avec filtre HEPA, idéal bureau ou chevet, alimentation USB-C, fonctionnement silencieux.",
+    "price": "34.90",
+    "compareAtPrice": "59.90",
+    "tags": ["maison", "bien-être", "tech"],
+    "whyTrending": "La qualité de l'air intérieur est une préoccupation croissante ; format compact facilite l'expédition."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Lampe de bureau LED avec chargeur sans fil",
+    "description": "Lampe à intensité réglable intégrant un chargeur à induction pour smartphone, port USB additionnel.",
+    "price": "27.90",
+    "compareAtPrice": "44.90",
+    "tags": ["maison", "bureau", "tech"],
+    "whyTrending": "Produit 2-en-1 pratique, cible le marché du télétravail toujours actif en 2026."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Diffuseur d'huiles essentielles avec veilleuse",
+    "description": "Diffuseur à ultrasons 300ml, arrêt automatique, veilleuse multicolore, idéal chambre ou salon.",
+    "price": "22.90",
+    "compareAtPrice": "39.90",
+    "tags": ["maison", "bien-être", "déco"],
+    "whyTrending": "Produit consommable associé (huiles essentielles), s'inscrit dans la tendance bien-être/lifestyle en forte croissance."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Mini blender portable rechargeable",
+    "description": "Blender USB-C pour smoothies et shakes en déplacement, lames en inox, corps sans BPA.",
+    "price": "24.90",
+    "compareAtPrice": "39.90",
+    "tags": ["maison", "cuisine", "nomade"],
+    "whyTrending": "Format nomade en phase avec les habitudes fitness/healthy, bon produit d'appel visuel pour les vidéos courtes."
+  },
+  {
+    "collection": "Beauté & Bien-être",
+    "title": "Masseur de cuir chevelu électrique",
+    "description": "Masseur waterproof avec 3 vitesses, embouts en silicone souple, utilisable sous la douche.",
+    "price": "16.90",
+    "compareAtPrice": "27.90",
+    "tags": ["beauté", "bien-être", "self-care"],
+    "whyTrending": "Catégorie self-care en forte hausse, marge élevée, très bon taux de partage sur les réseaux sociaux."
+  },
+  {
+    "collection": "Beauté & Bien-être",
+    "title": "Rouleau de gua sha en pierre naturelle",
+    "description": "Outil de massage facial en quartz rose ou obsidienne, favorise le drainage lymphatique et la détente.",
+    "price": "14.90",
+    "compareAtPrice": "24.90",
+    "tags": ["beauté", "skincare", "bien-être"],
+    "whyTrending": "Tendance skincare/rituel de soin durable, faible coût, marge élevée, contenu vidéo très partageable."
+  },
+  {
+    "collection": "Beauté & Bien-être",
+    "title": "Brosse nettoyante visage sonique",
+    "description": "Brosse rechargeable à vibrations soniques, silicone hypoallergénique, 2 vitesses, étanche IPX7.",
+    "price": "26.90",
+    "compareAtPrice": "44.90",
+    "tags": ["beauté", "skincare", "tech"],
+    "whyTrending": "Produit tech-beauté à forte valeur perçue avec un bon effet démonstration en vidéo courte."
+  },
+  {
+    "collection": "Beauté & Bien-être",
+    "title": "Coussin cervical ergonomique pour bureau",
+    "description": "Coussin en mousse à mémoire de forme pour soutenir la nuque en télétravail ou en voiture.",
+    "price": "21.90",
+    "compareAtPrice": "36.90",
+    "tags": ["bien-être", "ergonomie", "bureau"],
+    "whyTrending": "Répond à un problème concret (douleurs cervicales liées au télétravail), argumentaire de vente simple et efficace."
+  },
+  {
+    "collection": "Mode & Accessoires",
+    "title": "Bague connectée de suivi du sommeil",
+    "description": "Bague légère en titane, suit sommeil, fréquence cardiaque et activité, synchronisation application mobile.",
+    "price": "89.90",
+    "compareAtPrice": "129.90",
+    "tags": ["tech", "wearable", "santé"],
+    "whyTrending": "La wearable tech accessible explose en 2026 ; produit premium qui augmente le panier moyen de la boutique."
+  },
+  {
+    "collection": "Mode & Accessoires",
+    "title": "Lunettes de soleil polarisées pliables",
+    "description": "Monture légère pliable avec étui rigide, verres polarisés anti-UV400, unisexe.",
+    "price": "19.90",
+    "compareAtPrice": "34.90",
+    "tags": ["mode", "accessoire", "été"],
+    "whyTrending": "Accessoire d'impulsion peu coûteux, saisonnalité été, bon produit pour booster le panier moyen."
+  },
+  {
+    "collection": "Mode & Accessoires",
+    "title": "Sac banane technique multi-poches",
+    "description": "Sac banane en nylon déperlant, compartiments dédiés téléphone/cartes, bandoulière réglable.",
+    "price": "24.90",
+    "compareAtPrice": "39.90",
+    "tags": ["mode", "streetwear", "accessoire"],
+    "whyTrending": "Le style utilitaire/streetwear reste porteur, produit léger et facile à expédier."
+  },
+  {
+    "collection": "Sport & Plein air",
+    "title": "Set d'élastiques de résistance",
+    "description": "Kit de 5 bandes élastiques de résistances progressives avec sac de transport, pour renforcement musculaire à domicile.",
+    "price": "17.90",
+    "compareAtPrice": "29.90",
+    "tags": ["fitness", "sport", "maison"],
+    "whyTrending": "Le fitness à domicile reste une tendance durable, produit léger avec marge confortable."
+  },
+  {
+    "collection": "Sport & Plein air",
+    "title": "Gourde connectée avec rappel d'hydratation",
+    "description": "Gourde 750ml avec indicateur LED de rappel toutes les 2h, sans BPA, compatible application de suivi.",
+    "price": "23.90",
+    "compareAtPrice": "39.90",
+    "tags": ["fitness", "santé", "tech"],
+    "whyTrending": "Combine tendance santé/hydratation et gadget connecté abordable, bon effet démonstration en vidéo."
+  },
+  {
+    "collection": "Sport & Plein air",
+    "title": "Hamac de voyage ultra-léger",
+    "description": "Hamac en nylon parachute, capacité 200kg, sangles incluses, se range dans une pochette de la taille d'un poing.",
+    "price": "22.90",
+    "compareAtPrice": "37.90",
+    "tags": ["plein air", "camping", "voyage"],
+    "whyTrending": "Produit visuel fort pour du contenu outdoor/voyage, marge élevée et faible poids d'expédition."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Veilleuse lune LED personnalisable",
+    "description": "Veilleuse en forme de lune imprimée en 3D, luminosité réglable, personnalisable avec une photo à la commande.",
+    "price": "26.90",
+    "compareAtPrice": "44.90",
+    "tags": ["déco", "cadeau", "personnalisable"],
+    "whyTrending": "Les produits personnalisables augmentent la valeur perçue et se prêtent très bien aux cadeaux, forte conversion en période de fêtes."
+  },
+  {
+    "collection": "Maison & Cuisine",
+    "title": "Gourde isotherme en inox réutilisable",
+    "description": "Gourde double paroi, garde le froid 24h et le chaud 12h, capacité 500ml, plusieurs coloris.",
+    "price": "18.90",
+    "compareAtPrice": "29.90",
+    "tags": ["éco-responsable", "quotidien"],
+    "whyTrending": "Les produits éco-responsables gagnent en popularité, achat répétable, bonne porte d'entrée pour fidéliser la clientèle."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "title": "À propos",
+    "handle": "a-propos",
+    "body_html": "<p>Bienvenue dans notre boutique ! Nous sélectionnons avec soin des produits utiles et originaux pour simplifier votre quotidien. Notre mission : vous proposer une expérience d'achat rapide, fiable et agréable, du choix du produit jusqu'à la livraison.</p>"
+  },
+  {
+    "title": "Contact",
+    "handle": "contact",
+    "body_html": "<p>Une question sur une commande ou un produit ? Notre équipe vous répond sous 24 à 48h ouvrées via le formulaire de contact ou par email.</p>"
+  },
+  {
+    "title": "FAQ",
+    "handle": "faq",
+    "body_html": "<h3>Délais de livraison</h3><p>Comptez généralement entre 5 et 12 jours ouvrés selon votre localisation.</p><h3>Suivi de commande</h3><p>Un lien de suivi vous est envoyé par email dès l'expédition de votre colis.</p><h3>Retours</h3><p>Retours acceptés sous 30 jours, produit non utilisé et dans son emballage d'origine.</p><h3>Moyens de paiement</h3><p>Carte bancaire, Apple Pay, Google Pay et Shop Pay.</p>"
+  },
+  {
+    "title": "Livraison & Retours",
+    "handle": "livraison-retours",
+    "body_html": "<p>Toutes les commandes sont traitées sous 1 à 3 jours ouvrés. Le délai de livraison estimé est de 5 à 12 jours ouvrés. Vous disposez de 30 jours après réception pour demander un retour ou un échange.</p>"
+  },
+  {
+    "title": "Politique de confidentialité",
+    "handle": "politique-de-confidentialite",
+    "body_html": "<p>Nous collectons uniquement les données nécessaires au traitement de vos commandes (nom, adresse, email). Ces données ne sont jamais revendues à des tiers. À personnaliser selon votre conformité RGPD.</p>"
+  },
+  {
+    "title": "Conditions générales de vente",
+    "handle": "conditions-generales-de-vente",
+    "body_html": "<p>En passant commande sur cette boutique, vous acceptez nos conditions de vente : prix en euros TTC, paiement sécurisé, délais de livraison indicatifs, droit de rétractation de 14 jours conformément à la loi. À adapter avec votre juriste avant mise en ligne.</p>"
+  },
+  {
+    "title": "Mentions légales",
+    "handle": "mentions-legales",
+    "body_html": "<p>Raison sociale, adresse, SIRET et coordonnées de l'hébergeur à compléter ici avant la mise en ligne de la boutique.</p>"
+  }
+]
